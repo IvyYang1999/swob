@@ -1,7 +1,7 @@
 import { Bug, Lightbulb, MessageCircle, BookOpen, ExternalLink } from 'lucide-react'
 import { useT } from '../../i18n'
 
-const DISCORD_INVITE_URL = 'https://discord.gg/xX9NtpdZF'
+const DISCORD_INVITE_URL = 'https://discord.gg/9fbNDWkznv'
 const DOCS_URL = 'https://github.com/IvyYang1999/swob'
 
 function buildBugReportUrl(version: string, platform: string): string {

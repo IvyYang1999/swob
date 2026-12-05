@@ -1055,7 +1055,8 @@ const translations: Record<Locale, Record<string, string>> = {
     'about.feature_request': '许愿池',
     'about.wish_description': '提一个功能想法或改进建议',
     'about.discord': 'Discord 社区',
-    'about.discord_description': '加入社区讨论',
+    'about.community_description': '加入社区讨论',
+    'community.telegram': 'Telegram 社区',
     'about.docs': '文档与项目主页',
     'about.docs_description': '查看文档和源码',
 
@@ -2274,7 +2275,8 @@ const translations: Record<Locale, Record<string, string>> = {
     'about.feature_request': 'Feature Request',
     'about.wish_description': 'Suggest a feature or improvement',
     'about.discord': 'Discord Community',
-    'about.discord_description': 'Join the community discussion',
+    'about.community_description': 'Join the community discussion',
+    'community.telegram': 'Telegram Community',
     'about.docs': 'Documentation & Homepage',
     'about.docs_description': 'View docs and source code',
 

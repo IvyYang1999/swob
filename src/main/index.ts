@@ -1,5 +1,6 @@
 // MUST stay the first import: rebinds defunct stdio fds before anything
 // writes to console or spawns a child (see stdio-repair.ts).
+import { TELEGRAM_INVITE_URL } from '../shared/community-links'
 import { logSpawnSelfTest } from './stdio-repair'
 import { startupRuntimeSafety } from './runtime-isolation-bootstrap'
 import { app, shell, BrowserWindow, ipcMain, Menu, globalShortcut, screen, dialog, clipboard, nativeImage, type WebContents } from 'electron'
@@ -5713,7 +5714,7 @@ ipcMain.handle('shell:openExternal', async (_event, url: string) => {
   const allowed = [...ALLOWED_EXTERNAL_DOMAINS].some(
     (domain) => hostname === domain || hostname.endsWith(`.${domain}`)
   )
-  if (!allowed) {
+  if (!allowed && parsed.href !== TELEGRAM_INVITE_URL) {
     throw new Error(`Domain not in allowlist: ${hostname}`)
   }
   await shell.openExternal(url)

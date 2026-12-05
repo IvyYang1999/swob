@@ -1,7 +1,7 @@
-import { Bug, Lightbulb, MessageCircle, BookOpen, ExternalLink } from 'lucide-react'
+import { Bug, Lightbulb, MessageCircle, Send, BookOpen, ExternalLink } from 'lucide-react'
 import { useT } from '../../i18n'
+import { DISCORD_INVITE_URL, TELEGRAM_INVITE_URL } from '../../../../shared/community-links'
 
-const DISCORD_INVITE_URL = 'https://discord.gg/9fbNDWkznv'
 const DOCS_URL = 'https://github.com/IvyYang1999/swob'
 
 function buildBugReportUrl(version: string, platform: string): string {
@@ -67,8 +67,14 @@ export function AboutSection({ appInfo }: { appInfo: { version: string; platform
         <LinkRow
           icon={MessageCircle}
           label={t('about.discord')}
-          description={t('about.discord_description')}
+          description={t('about.community_description')}
           onClick={() => openExternal(DISCORD_INVITE_URL)}
+        />
+        <LinkRow
+          icon={Send}
+          label={t('community.telegram')}
+          description={t('about.community_description')}
+          onClick={() => openExternal(TELEGRAM_INVITE_URL)}
         />
         <LinkRow
           icon={BookOpen}

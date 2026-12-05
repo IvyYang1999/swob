@@ -1,8 +1,8 @@
 import { useState, useRef, useEffect } from 'react'
-import { HelpCircle, BookOpen, Keyboard, Bug, MessageCircle } from 'lucide-react'
+import { HelpCircle, BookOpen, Keyboard, Bug, MessageCircle, Send } from 'lucide-react'
 import { useT } from '../i18n'
+import { DISCORD_INVITE_URL, TELEGRAM_INVITE_URL } from '../../../shared/community-links'
 
-const DISCORD_INVITE_URL = 'https://discord.gg/xX9NtpdZF'
 const DOCS_URL = 'https://github.com/IvyYang1999/swob'
 const WISH_URL = 'https://github.com/IvyYang1999/swob/issues/new?labels=wish&title='
 
@@ -100,6 +100,11 @@ export function HelpMenu() {
             icon={MessageCircle}
             label={t('toolbar.help_discord')}
             onClick={() => { openExternal(DISCORD_INVITE_URL); setOpen(false) }}
+          />
+          <HelpMenuItem
+            icon={Send}
+            label={t('community.telegram')}
+            onClick={() => { openExternal(TELEGRAM_INVITE_URL); setOpen(false) }}
           />
         </div>
       )}
